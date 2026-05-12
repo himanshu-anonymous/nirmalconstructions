@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Nirmal Constructions</title>
+    <meta name="description" content="Get in touch with Nirmal Constructions. Fill out our detailed quote form, call us, or visit our physical office location in NY.">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css?v=1.1">
+</head>
+<body>
+
+    <!-- Navigation Header -->
+    <header class="header scrolled">
+        <div class="container nav-container">
+            <a href="index.html" class="logo-container">
+                <img src="assets/renu_logo.png" alt="Nirmal Logo" class="logo-img">
+                <span class="logo-text">NIRMAL</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+            </nav>
+            
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-primary">Get A Quote</a>
+            </div>
+
+            <button class="menu-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Hero Section -->
+    <section class="page-hero">
+        <div class="container">
+            <div class="reveal">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span class="breadcrumb-separator">/</span>
+                    <span>Contact Us</span>
+                </div>
+                <h1 class="page-hero-title">Get In Touch With Us</h1>
+                <p style="color: rgba(255,255,255,0.7); max-width: 600px;">Ready to break ground on your next project? Drop us a line or visit our central corporate location to consult with an engineer.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content Section -->
+    <section class="section" style="background-color: var(--white);">
+        <div class="container contact-page-container">
+            
+            <div class="contact-flex">
+                <!-- Left: Contact Info -->
+                <div class="contact-info-box reveal">
+                    <div>
+                        <span class="section-tag">Contact Options</span>
+                        <h2 class="section-title" style="margin-bottom: 15px;">Let's Talk Architecture</h2>
+                        <p style="color: var(--text-muted);">We're eager to discuss scope parameters, site plans, design possibilities, and realistic scheduling windows. Contact us anytime.</p>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Our Office HQ</h4>
+                            <p>123 Construction Plaza, Skyline Drive, New York, NY 10012</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Direct Phone Line</h4>
+                            <p>Main Line: +1 (555) 984-2034<br>Support Desk: +1 (555) 984-5000</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Digital Mailbox</h4>
+                            <p>Sales: sales@nirmalconstructions.com<br>General: contact@nirmalconstructions.com</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Operational Hours</h4>
+                            <p>Monday - Friday: 8:00 AM to 6:00 PM<br>Saturday: 9:00 AM to 1:00 PM (By Appointment)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Contact Form -->
+                <div class="contact-form-wrapper reveal">
+                    <h3 style="font-size: 1.5rem; margin-bottom: 25px;">Request A Free Project Quote</h3>
+                    <form action="#" class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your request was sent successfully.');">
+                        <div class="contact-form-2col">
+                            <div class="form-group">
+                                <label for="fname" class="form-label">First Name</label>
+                                <input type="text" id="fname" class="form-input" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lname" class="form-label">Last Name</label>
+                                <input type="text" id="lname" class="form-input" placeholder="Doe" required>
+                            </div>
+                        </div>
+
+                        <div class="contact-form-2col">
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address</label>
+                                <input type="email" id="email" class="form-input" placeholder="john@company.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="phone" class="form-input" placeholder="+1 (555) 000-0000" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ptype" class="form-label">Project Category</label>
+                            <input type="text" id="ptype" class="form-input" placeholder="e.g. Residential Villa, Office Interior, Renovation" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message" class="form-label">Brief Project Outline / Scope</label>
+                            <textarea id="message" class="form-textarea" placeholder="Describe your goals, desired timeframe, and special layout requests..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Transmit Proposal Request</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Full Width Map View -->
+            <div class="map-container reveal">
+                <!-- Embedded dynamic Google Maps frame pointing broadly to NYC Midtown region for display -->
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.2528000654!2d-74.11976254846763!3d40.69766374859258!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1683800000000!5m2!1sen!2sin" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="footer-logo-wrap">
+                        <div class="circular-logo-container">
+                            <img src="assets/renu_logo.png" alt="Nirmal Circular Logo">
+                        </div>
+                        <span class="logo-text">NIRMAL</span>
+                    </div>
+                    <p class="footer-tagline">"Strong Foundations, Timeless Quality, Your Vision, Our Commitment."</p>
+                </div>
+                
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="projects.html" class="footer-link">Projects</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Get In Touch</h4>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>123 Construction Plaza, Skyline Drive, NY 10012</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>+1 (555) 984-2034</div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>contact@nirmalconstructions.com</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; 2026 Nirmal Constructions. All rights reserved.
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main Scripts -->
+    <script src="script.js?v=1.1"></script>
+</body>
+</html>

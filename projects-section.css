@@ -1,0 +1,429 @@
+/* Isolated styles for the Framer-mimicking Projects Section */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Color Mapping & Typography setup */
+.projects-isolated-section {
+    font-family: 'Inter', sans-serif;
+    --local-green: #A7C139;
+    --local-dark: #2B2A28;
+    --local-light: #F0F0F0;
+    --local-text: #30312E;
+    --local-text-muted: #5E5E5C;
+    --local-white: #FFFFFF;
+    
+    background-color: var(--local-white);
+    padding: 100px 0;
+    overflow: hidden;
+}
+
+/* 1. Section & Containers */
+.framer-etl8c4 {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
+}
+
+.framer-1verdvr {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+/* 2. Header and CTA button layout */
+.framer-1l1q87c {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.framer-1gbcr5 {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* Badge: 'Excellence in Action' */
+.framer-OH7jg {
+    display: inline-flex;
+    align-items: center;
+    background-color: var(--local-light);
+    border-radius: 100px;
+    padding: 6px 16px 6px 6px;
+    gap: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.framer-1en6es8 {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: var(--local-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--local-white);
+}
+
+.framer-1en6es8 svg {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+}
+
+.framer-1962s97 p {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin: 0;
+    text-transform: uppercase;
+    color: var(--local-dark);
+}
+
+/* Main Title & Subheading */
+.framer-sz0z9d {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.framer-1kt2jv9 h2 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--local-dark);
+    line-height: 1.1;
+    margin: 0;
+}
+
+.framer-v27khx p {
+    font-size: 1.05rem;
+    color: var(--local-text-muted);
+    max-width: 580px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* 3. New Button Component Swap styling */
+.framer-1258pz8-container {
+    display: inline-block;
+}
+
+.framer-0vqhw {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    background-color: var(--local-green);
+    border-radius: 30px;
+    padding: 10px 10px 10px 24px;
+    text-decoration: none;
+    transition: all 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    cursor: pointer;
+    border: none;
+}
+
+.framer-text {
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: var(--local-white);
+    margin: 0;
+    white-space: nowrap;
+}
+
+.framer-1glsmpx {
+    width: 32px;
+    height: 32px;
+    background-color: var(--local-white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+    position: relative;
+}
+
+.framer-vn1v7::before {
+    content: '→';
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    color: var(--local-green);
+    font-size: 1.1rem;
+}
+
+.framer-0vqhw:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(167, 193, 57, 0.3);
+    background-color: var(--local-dark);
+}
+
+.framer-0vqhw:hover .framer-text {
+    color: var(--local-white);
+}
+
+.framer-0vqhw:hover .framer-1glsmpx {
+    transform: rotate(-45deg);
+}
+
+.framer-0vqhw:hover .framer-vn1v7::before {
+    color: var(--local-dark);
+}
+
+/* 4. Project Cards Stack */
+.framer-1k3vwtp {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.framer-fsulD {
+    display: flex;
+    background-color: var(--local-light);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    border: 1px solid rgba(0,0,0,0.04);
+}
+
+.framer-fsulD:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+}
+
+@media (max-width: 992px) {
+    .framer-fsulD {
+        flex-direction: column;
+    }
+}
+
+/* Left-side Content in Card */
+.framer-19l525k {
+    flex: 1;
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+@media (max-width: 576px) {
+    .framer-19l525k {
+        padding: 32px 24px;
+    }
+}
+
+.framer-az3pnd {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.framer-1k0wkzh h3 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--local-dark);
+    margin: 0;
+}
+
+.framer-tccu7u p {
+    font-size: 1rem;
+    color: var(--local-text-muted);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* Tags inside Card Content */
+.framer-b5348h {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.framer-v-dcuyaa {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(43, 42, 40, 0.2);
+    border-radius: 100px;
+    padding: 6px 14px;
+    background: transparent;
+    transition: border-color 0.3s ease;
+}
+
+.framer-v-dcuyaa:hover {
+    border-color: var(--local-green);
+}
+
+.framer-v-dcuyaa svg {
+    width: 14px;
+    height: 14px;
+    fill: var(--local-text-muted);
+}
+
+.framer-v-dcuyaa .framer-text-small {
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--local-dark);
+}
+
+/* Card Bottom Action (Row) */
+.framer-1we2ia0 {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* 5. Right-side Image Comparison Slider */
+.framer-izdt7j-container {
+    flex: 1.2;
+    position: relative;
+    min-height: 400px;
+    background-color: #E0E0E0;
+}
+
+@media (max-width: 992px) {
+    .framer-izdt7j-container {
+        height: 350px;
+        min-height: auto;
+    }
+}
+
+.slider-root {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    cursor: ew-resize;
+    user-select: none;
+}
+
+.slider-image-after {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.slider-image-after img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.slider-image-before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    clip-path: inset(0 50% 0 0);
+    z-index: 1;
+}
+
+.slider-image-before img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Slider Labels (Badges) */
+.slider-label {
+    position: absolute;
+    bottom: 16px;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+    color: var(--local-white);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 600;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.label-before {
+    left: 16px;
+}
+
+.label-after {
+    right: 16px;
+}
+
+/* Slider Splitter Handle */
+.slider-handle-line {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 2px;
+    height: 100%;
+    background-color: var(--local-white);
+    box-shadow: 0 0 8px rgba(0,0,0,0.3);
+    transform: translateX(-1px);
+    pointer-events: none;
+    z-index: 2;
+}
+
+.slider-handle-circle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--local-white);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transform: translate(-50%, -50%);
+    z-index: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    pointer-events: none;
+}
+
+/* Double arrow inside circle handle */
+.slider-handle-arrows {
+    display: flex;
+    gap: 6px;
+    color: var(--local-dark);
+}
+
+.slider-handle-arrows::before {
+    content: '◄';
+    font-size: 10px;
+}
+
+.slider-handle-arrows::after {
+    content: '►';
+    font-size: 10px;
+}
+
+/* Animations & Scroll Reveal helpers */
+.ssr-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    will-change: transform, opacity;
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), 
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ssr-reveal.ssr-active {
+    opacity: 1;
+    transform: translateY(0);
+}
