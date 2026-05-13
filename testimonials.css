@@ -1,0 +1,282 @@
+/* Isolated testimonials styling adhering to Framer specs and global system variables */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap');
+
+.testimonials-wrapper {
+    background-color: #F0F0F0; /* Specific light gray background for masonry section */
+    font-family: 'Inter', sans-serif;
+}
+
+/* 1. Testimonial Hero Section with double overlays */
+.testimonials-hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    background-color: #1B1C1A;
+}
+
+.hero-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+/* Double Overlay Mechanic */
+.hero-overlay-multiply {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(43, 42, 40, 0.75);
+    mix-blend-mode: multiply;
+    z-index: 2;
+}
+
+.hero-overlay-gradient {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent 40%, #1B1C1A 100%);
+    z-index: 3;
+}
+
+.testimonials-hero .container {
+    position: relative;
+    z-index: 4;
+    color: #FFFFFF;
+    max-width: 850px;
+}
+
+.testimonials-hero .hero-title {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 24px;
+    letter-spacing: -0.5px;
+}
+
+.testimonials-hero .hero-description {
+    font-size: clamp(1rem, 2vw, 1.2rem);
+    line-height: 1.7;
+    color: rgba(255, 255, 255, 0.85);
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+}
+
+/* Minimalist mouse indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 5;
+}
+
+.mouse-icon {
+    width: 28px;
+    height: 45px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    position: relative;
+}
+
+.mouse-wheel {
+    width: 4px;
+    height: 8px;
+    background-color: #A7C139;
+    border-radius: 2px;
+    position: absolute;
+    top: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: wheelScroll 1.8s ease infinite;
+}
+
+@keyframes wheelScroll {
+    0% { top: 8px; opacity: 1; }
+    50% { top: 18px; opacity: 0.5; }
+    100% { top: 8px; opacity: 0; }
+}
+
+/* 2. Masonry Section & Componentry */
+.testimonials-section {
+    padding: 100px 0;
+    position: relative;
+    z-index: 10;
+}
+
+.testimonial-masonry {
+    column-count: 3;
+    column-gap: 20px;
+    width: 100%;
+}
+
+@media (max-width: 992px) {
+    .testimonial-masonry {
+        column-count: 2;
+    }
+}
+
+@media (max-width: 600px) {
+    .testimonial-masonry {
+        column-count: 1;
+    }
+}
+
+/* Individual Card Properties */
+.testimonial-card {
+    break-inside: avoid;
+    margin-bottom: 20px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+}
+
+/* Sub-Component 1: Image container */
+.testimonial-image-wrap {
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    padding: 12px 12px 0 12px;
+    background-color: #FFFFFF;
+}
+
+.testimonial-top-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px; /* Specified corner rounded value */
+    display: block;
+}
+
+/* Card Content Boxes */
+.testimonial-inner {
+    padding: 32px;
+    background-color: #000000; /* Specified dark backing */
+    color: #FFFFFF;
+    position: relative;
+    overflow: hidden;
+}
+
+.testimonial-inner.text-only {
+    background-color: #FFFFFF;
+    color: #2B2A28;
+}
+
+/* Background Quote SVG mark for text-only */
+.quote-bg-svg {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 80px;
+    height: 80px;
+    color: #2B2A28;
+    opacity: 0.12; /* 12% specified opacity */
+    pointer-events: none;
+}
+
+.testimonial-inner.text-only .quote-text {
+    color: #2B2A28;
+}
+
+/* Star Rating Mechanism */
+.star-rating {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+    position: relative;
+    z-index: 2;
+}
+
+.star-rating svg {
+    width: 16px;
+    height: 16px;
+    fill: #A7C139; /* Corporate Green stars */
+}
+
+/* Review Quote */
+.quote-text {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    position: relative;
+    z-index: 2;
+}
+
+/* User Identifier Segment */
+.reviewer-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+    z-index: 2;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 20px;
+}
+
+.testimonial-inner.text-only .reviewer-meta {
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.reviewer-avatar {
+    width: 48px; /* 48px circular requested */
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 2px solid #A7C139;
+}
+
+.reviewer-info h4 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.reviewer-info span {
+    font-size: 0.8rem;
+    color: #8E8E8E;
+}
+
+/* Center load button container */
+.load-more-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+/* 3. Technical Reveal glide animation helpers */
+.glide-reveal {
+    opacity: 0;
+    transform: translateY(50px); /* TranslateY 50px start */
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), 
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.glide-reveal.glide-active {
+    opacity: 1;
+    transform: translateY(0);
+}

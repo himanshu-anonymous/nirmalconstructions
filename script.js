@@ -140,9 +140,52 @@ document.addEventListener('DOMContentLoaded', () => {
         threshold: 0.10,
         rootMargin: '0px 0px -40px 0px'
     });
-    
     ssrElements.forEach(el => {
         ssrObserver.observe(el);
     });
+
+    // 7. Glide Reveal Observer (for Testimonial Masonry Cards)
+    const glideElements = document.querySelectorAll('.glide-reveal');
+    const glideObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                entry.target.classList.add('glide-active');
+                observer.unobserve(entry.target);
+            }
+        });
+    }, {
+        threshold: 0.10,
+        rootMargin: '0px 0px -20px 0px'
+    });
+    
+    glideElements.forEach(el => {
+        glideObserver.observe(el);
+    });
+
+    // 8. Testimonial Load More Mechanism
+    const loadMoreBtn = document.getElementById('load-more-reviews');
+    if (loadMoreBtn) {
+        loadMoreBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            
+            const hiddenCards = document.querySelectorAll('.testimonial-card[data-hidden="true"]');
+            hiddenCards.forEach((card, index) => {
+                // Reveal with staggered timeout delay
+                setTimeout(() => {
+                    card.style.display = 'block';
+                    // trigger layout reflow then observe for glide
+                    card.offsetHeight; 
+                    glideObserver.observe(card);
+                }, index * 100);
+            });
+            
+            // Remove or hide the load more button
+            const parent = loadMoreBtn.closest('.load-more-container');
+            if (parent) {
+                parent.style.opacity = '0';
+                setTimeout(() => parent.remove(), 500);
+            }
+        });
+    }
 });
 
